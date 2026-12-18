@@ -34,7 +34,31 @@ The pipeline uses **pdfplumber** to extract tables and deterministic rules to re
 
 ## Screenshots
 
-Screenshots of the upload workflow, configuration, rankings, analytics, and Ask RankMe will be added here.
+### Discover the platform
+
+![RankMe.lk landing page](screenshots/01-landing-page-1.png)
+
+### Upload result sheets
+
+![Upload one or more academic result PDFs](screenshots/11-rank-analyzer-4-pdf-upload-section.png)
+
+### Configure the analysis
+
+![Group result documents into modules](screenshots/16-academic-configuration-section-1.png)
+
+![Choose a grading policy and ranking methodology](screenshots/20-academic-configuration-section-5.png)
+
+### Explore rankings and cohort results
+
+![Overall rankings overview and eligible student count](screenshots/30-ranking-generation-1.png)
+
+![Subject and cohort overview](screenshots/36-subject-and-cohort-1.png)
+
+![Cohort score distribution and analytics](screenshots/42-analysis.png)
+
+### Revisit saved analyses
+
+![Saved analyses in My Ranks](screenshots/47-my-ranks-1.png)
 
 ## Try it
 
